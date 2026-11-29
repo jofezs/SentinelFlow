@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Build context: repository root (needs libs/common).
 
-FROM hadolint/hadolint:v2.12.0 AS hadolint
+FROM hadolint/hadolint:v2.15.1 AS hadolint
 
 FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b AS builder
 ENV PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
